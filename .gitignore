@@ -1,0 +1,11 @@
+/nga-launcher
+/proxy-pool
+/ns-shell
+/diagnose
+/container-run
+/scheduler
+/scheduler-v2
+/test_alloc
+/agent
+/libquota.so
+*.o
